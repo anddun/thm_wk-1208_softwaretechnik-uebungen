@@ -29,8 +29,12 @@ die Arbeit mit einem Agenten gilt daraus Folgendes.
   GitHub-Benutzernamen oder lass es weg.
 - **Push und Pull Request nur auf ausdrückliche Bitte.** Was übertragen wird,
   ist für alle lesbar; das entscheidet die Person selbst.
-- **Ein Anliegen je Commit**, mit einer Nachricht, die sagt, was sich
-  ändert, etwa `Anforderungen für mmustermann ergänzen`.
+- **Ein Anliegen je Commit**, mit einer Nachricht nach Conventional Commits:
+  `<typ>(<bereich>): <beschreibung>`. Der Typ sagt, welche Art Änderung es
+  ist (`feat` Neues, `fix` Korrektur, `docs` Text und Dokumentation, `chore`
+  Aufräumen), der Bereich nennt die Übung (`ue03`), die Beschreibung sagt
+  auf Deutsch, was sich ändert, etwa
+  `docs(ue03): Anforderungen für mmustermann ergänzen`.
 
 Steht in einer Übung oder in der `README.md` eines Übungsverzeichnisses
 etwas anderes, gilt das, was dort steht.
